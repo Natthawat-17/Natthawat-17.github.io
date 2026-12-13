@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natthawat Kittikhunsingkhon | Case files</title>
+  <meta name="description" content="Portfolio of Natthawat Kittikhunsingkhon, Computer Engineering and Digital Technology student at Chulalongkorn University: robotics, computer vision, web apps and games.">
+  <meta property="og:title" content="Natthawat Kittikhunsingkhon | Case files">
+  <meta property="og:description" content="Robotics, computer vision, web apps and games by a CEDT student at Chulalongkorn University.">
+  <meta property="og:image" content="https://natthawat-17.github.io/assets/img/etb-boss.jpg">
+  <meta name="theme-color" content="#1d3a2f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#cases">Skip to the case files</a>
+
+  <header class="topbar">
+    <a class="brand" href="#clues">N. Kittikhunsingkhon</a>
+    <nav aria-label="Sections">
+      <a href="#cases">Case files</a>
+      <a href="#commendations">Commendations</a>
+      <a href="#background">Background</a>
+      <a href="#tip">Send a tip</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- The evidence board -->
+    <section id="clues" class="board" aria-labelledby="subject-name">
+      <div class="board-frame">
+        <svg class="strings" aria-hidden="true"></svg>
+        <div class="board-grid">
+          <article class="subject" id="subject">
+            <span class="pin" aria-hidden="true"></span>
+            <p class="subject-kicker">Subject of investigation</p>
+            <h1 id="subject-name">Natthawat Kittikhunsingkhon</h1>
+            <p>First-year Computer Engineering and Digital Technology student at Chulalongkorn University. I build robots, computer-vision experiments, web apps and games.</p>
+            <p class="subject-meta">Based in Bangkok. Went to school in Chiang Mai.</p>
+          </article>
+
+          <a class="clue" href="#background" style="--r:-3deg; --area:c1">
+            <span class="pin" aria-hidden="true"></span>
+            <strong>4.00 GPAX</strong> from grade 7 to grade 12.
+            <span class="clue-link">Background check</span>
+          </a>
+          <a class="clue" href="#commendations" style="--r:2.5deg; --area:c2">
+            <span class="pin" aria-hidden="true"></span>
+            <strong>National gold medal</strong> in robotics, February 2023.
+            <span class="clue-link">Commendations</span>
+          </a>
+          <a class="clue" href="#case-competitive-programming" style="--r:1.5deg; --area:c3">
+            <span class="pin" aria-hidden="true"></span>
+            Reached <strong>Camp 2</strong> of the POSN Computer Olympiad.
+            <span class="clue-link">Case 2025-05</span>
+          </a>
+          <a class="clue" href="#case-erase-the-board" style="--r:-2deg; --area:c4">
+            <span class="pin" aria-hidden="true"></span>
+            <strong>38,000 lines</strong> of Luau in one Roblox game.
+            <span class="clue-link">Case 2026-11</span>
+          </a>
+          <a class="clue" href="#case-thai-flashcards" style="--r:-1.5deg; --area:c5">
+            <span class="pin" aria-hidden="true"></span>
+            A <strong>live web app</strong> with Google sign-in.
+            <span class="clue-link">Case 2026-10</span>
+          </a>
+          <a class="clue" href="#case-remind-me" style="--r:3deg; --area:c6">
+            <span class="pin" aria-hidden="true"></span>
+            A <strong>government grant</strong> from the National Software Contest.
+            <span class="clue-link">Case 2024-02</span>
+          </a>
+        </div>
+      </div>
+      <p class="board-note">Every clue on the board leads to its evidence.</p>
+    </section>
+
+    <!-- Case files -->
+    <section id="cases" class="desk" aria-labelledby="cases-title">
+      <div class="desk-head">
+        <h2 id="cases-title">Case files</h2>
+        <p>Eight projects, newest first. Open a folder to read the report.</p>
+      </div>
+
+      <div class="cabinet">
+        <details class="case" id="case-erase-the-board" open>
+          <summary>
+            <span class="case-no">Case 2026-11</span>
+            <span class="case-title">Erase the Board</span>
+            <span class="case-line">A co-op Roblox game about cleaning giant whiteboards</span>
+            <span class="stamp stamp-open">Ongoing</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>November 2026</dd></div>
+              <div><dt>Status</dt><dd>In development, not yet published</dd></div>
+              <div><dt>Role</dt><dd>Designer and director, working with AI coding agents</dd></div>
+              <div><dt>Tools</dt><dd>Luau, Roblox Studio, Blender, Python</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>Players erase ink pixel by pixel, sell it and buy better tools, drones and new worlds. Each of the 3 worlds ends in a boss fight.</li>
+                <li>The client draws each stroke at once; the server checks every stroke before paying out, so players can't fake their progress.</li>
+                <li>A lobby groups up to 4 friends and sends them to a private server together.</li>
+                <li>Saves are written safely: if a player's data fails to load, that session never overwrites it.</li>
+                <li>Most of the code was written by AI coding agents (Claude Code and Antigravity) from briefs I wrote. I designed the game and its economy, and play-tested every build on PC and an Android phone.</li>
+              </ul>
+              <p class="leads"><a href="https://github.com/Natthawat-17/erase-the-board">Read the code on GitHub</a></p>
+            </div>
+            <div class="evidence">
+              <figure class="photo" style="--r:-2deg">
+                <img src="assets/img/etb-boss.jpg" alt="A giant ink octopus boss rising behind a whiteboard covered in scribbles" width="1024" height="1024" loading="lazy">
+                <figcaption>Exhibit A: the World 1 boss</figcaption>
+              </figure>
+              <figure class="photo" style="--r:1.5deg">
+                <img src="assets/img/etb-gameplay.jpg" alt="A player erasing a whiteboard, with the cleaning progress bar at the top" width="1280" height="488" loading="lazy">
+                <figcaption>Exhibit B: a board being cleaned</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-thai-flashcards">
+          <summary>
+            <span class="case-no">Case 2026-10</span>
+            <span class="case-title">Thai Flashcards</span>
+            <span class="case-line">A web app that turns English sentences into Thai flashcards</span>
+            <span class="stamp">Solved</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>October 2026</dd></div>
+              <div><dt>Status</dt><dd>Live on Vercel</dd></div>
+              <div><dt>Role</dt><dd>Solo project</dd></div>
+              <div><dt>Tools</dt><dd>Python, Flask, PostgreSQL, spaCy, DeepL API, Vercel</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>Type a sentence, get each word as a Thai flashcard with its word type, then review the cards English-first or Thai-first.</li>
+                <li>Three sources work together: DeepL translates each word in the context of its sentence, an 83,000-entry LEXiTRON dictionary offers other meanings, and spaCy labels the word type.</li>
+                <li>Visitors start as guests; signing in with Google keeps their words across devices. The server, not the page, verifies every sign-in.</li>
+                <li>Every database query is scoped to its user, and daily limits are stored in the database so they hold on serverless hosting.</li>
+              </ul>
+              <p class="leads">
+                <a href="https://thai-flashcards-three.vercel.app">Try the live app</a>
+                <a href="https://github.com/Natthawat-17/thai-flashcards">Read the code on GitHub</a>
+              </p>
+            </div>
+            <div class="evidence">
+              <figure class="photo" style="--r:1.5deg">
+                <img src="assets/img/tf-desktop.jpg" alt="The sentence 'I love you' split into three flashcards, each with a Thai suggestion and its word type" width="1200" height="912" loading="lazy">
+                <figcaption>Exhibit A: one sentence, three cards</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-morning-news-bot">
+          <summary>
+            <span class="case-no">Case 2026-08</span>
+            <span class="case-title">Morning News Bot</span>
+            <span class="case-line">A Telegram bot that summarizes Thai headlines with Gemini</span>
+            <span class="stamp">Solved</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>August 2026</dd></div>
+              <div><dt>Status</dt><dd>Finished</dd></div>
+              <div><dt>Role</dt><dd>Solo project</dd></div>
+              <div><dt>Tools</dt><dd>Python, Gemini API, Telegram Bot API, GitHub Actions</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>Reads the top 5 headlines from Google News Thailand, asks Gemini 2.5 Flash for a four-sentence summary and sends it to Telegram.</li>
+                <li>Keys live in environment variables, and a GitHub Actions schedule can run it at 07:00 every day.</li>
+              </ul>
+              <p class="leads"><a href="https://github.com/Natthawat-17/morning-news-bot">Read the code on GitHub</a></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-stock-sabai">
+          <summary>
+            <span class="case-no">Case 2026-03</span>
+            <span class="case-title">Stock Sabai</span>
+            <span class="case-line">An AI inventory assistant for small Thai shops</span>
+            <span class="stamp stamp-blue">Pitched</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>March 2026</dd></div>
+              <div><dt>Status</dt><dd>Business plan and pitch</dd></div>
+              <div><dt>Role</dt><dd>Co-designer in a team of 5 (Team Ingénierie de Louis)</dd></div>
+              <div><dt>Tools</dt><dd>XGBoost, Python, FastAPI, PostgreSQL (planned stack)</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>Small shops lose sales when a shelf runs empty. Stock Sabai forecasts demand and warns the owner before an item runs out.</li>
+                <li>The forecast combines XGBoost with weather, Thai festivals and TikTok and Facebook trends.</li>
+                <li>Planned as a THB 399 a month subscription that breaks even in year 4.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-hand-gesture">
+          <summary>
+            <span class="case-no">Case 2026-03</span>
+            <span class="case-title">Hand Gesture Voxel Builder</span>
+            <span class="case-line">Place 3D blocks in the air with a pinch, seen by a webcam</span>
+            <span class="stamp">Solved</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>March 2026</dd></div>
+              <div><dt>Status</dt><dd>Working prototype</dd></div>
+              <div><dt>Role</dt><dd>Solo project</dd></div>
+              <div><dt>Tools</dt><dd>Python, OpenCV, MediaPipe</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>MediaPipe tracks 21 points on the hand. When the thumb tip and index tip touch, a block appears under the finger.</li>
+                <li>How far the hand is from the camera picks the layer, and blocks are drawn back to front in an isometric grid.</li>
+                <li>Smoothing the cursor removes jitter without making it feel slow.</li>
+                <li>The same project also counts raised fingers, from 0 to 5.</li>
+              </ul>
+              <p class="leads"><a href="https://github.com/Natthawat-17/hand-gesture-voxel-builder">Read the code on GitHub</a></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-mushroom-house">
+          <summary>
+            <span class="case-no">Case 2025</span>
+            <span class="case-title">Smart Knockdown Mushroom House</span>
+            <span class="case-line">A portable mushroom house with evaporative cooling, for Samsung Solve for Tomorrow</span>
+            <span class="stamp stamp-blue">Prototype</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>2025</dd></div>
+              <div><dt>Status</dt><dd>Prototype, Samsung Solve for Tomorrow 2025</dd></div>
+              <div><dt>Tools</dt><dd>Evaporative cooling (E-WARPs), planned IoT control</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>A mushroom house that farmers can take apart and move, kept cool by evaporation instead of air conditioning.</li>
+                <li>Took part in the Samsung Solve for Tomorrow 2025 design thinking and entrepreneurship workshops.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-competitive-programming">
+          <summary>
+            <span class="case-no">Case 2025-05</span>
+            <span class="case-title">Competitive Programming</span>
+            <span class="case-line">68 C++ solutions from POSN Computer Olympiad training</span>
+            <span class="stamp">Solved</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>December 2024 to May 2025</dd></div>
+              <div><dt>Status</dt><dd>Reached POSN Camp 2</dd></div>
+              <div><dt>Tools</dt><dd>C++</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>Worked through the TOI-Zero practice set (levels A1 and A2): loops, arrays, sorting, greedy and brute-force search.</li>
+                <li>Completed POSN Camp 1 in October 2024 and went on to Camp 2 at Chiang Mai University in 2025.</li>
+              </ul>
+              <p class="leads"><a href="https://github.com/Natthawat-17/competitive-programming">Read the solutions on GitHub</a></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="case" id="case-remind-me">
+          <summary>
+            <span class="case-no">Case 2024-02</span>
+            <span class="case-title">Remind Me</span>
+            <span class="case-line">A screen-time app for teens, for the 26th National Software Contest</span>
+            <span class="stamp">Solved</span>
+          </summary>
+          <div class="report">
+            <dl class="fields">
+              <div><dt>Opened</dt><dd>February 2024</dd></div>
+              <div><dt>Status</dt><dd>Passed the first round, grant awarded</dd></div>
+              <div><dt>Role</dt><dd>Co-developer in a team of 3</dd></div>
+              <div><dt>Tools</dt><dd>React Native, TypeScript, Firebase</dd></div>
+            </dl>
+            <div class="findings">
+              <h3>Findings</h3>
+              <ul>
+                <li>An Android app that helps teenagers limit their own screen time.</li>
+                <li>Passed the first round of the 26th National Software Contest (NSC) and received a THB 2,000 development grant.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Commendations -->
+    <section id="commendations" class="desk" aria-labelledby="comm-title">
+      <div class="sheet">
+        <h2 id="comm-title">Commendations</h2>
+        <table class="ledger">
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Commendation</th><th scope="col">Where</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Aug 2025</td><td>2nd Runner-up</td><td>AI Robot Camp 2025 Thailand</td></tr>
+            <tr><td>Feb 2025</td><td>Finalist, MAHOUT GAME Robot Competition (Royal Trophy)</td><td>Chiang Mai University</td></tr>
+            <tr><td>2024–2025</td><td>Completed Camp 1, advanced to Camp 2</td><td>POSN Computer Olympiad</td></tr>
+            <tr><td>2024</td><td>Outstanding Student Award and scholarship; first in class, grade 10</td><td>Chongfah Xinseung Wanichbumrung School</td></tr>
+            <tr><td>2024</td><td>First-round grant, THB 2,000</td><td>26th National Software Contest (NSC)</td></tr>
+            <tr><td>Nov 2023</td><td>Gold medal, 1st place, robot competition, grades 10–12</td><td>71st Student Art and Handicraft Festival, Chiang Mai area round</td></tr>
+            <tr><td>Feb 2023</td><td><span class="hl">Gold medal, 1st place, national intermediate robot competition, grades 7–9</span></td><td>70th National Student Art and Handicraft Festival, Office of the Basic Education Commission</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Background -->
+    <section id="background" class="desk" aria-labelledby="bg-title">
+      <div class="sheet sheet-two">
+        <h2 id="bg-title">Background check</h2>
+        <div class="col">
+          <h3>Education</h3>
+          <p><strong>Chulalongkorn University</strong>, Bangkok<br>B.Eng. in Computer Engineering and Digital Technology (CEDT), 2026 to present</p>
+          <p><strong>Chongfah Xinseung Wanichbumrung School</strong>, Chiang Mai<br>Science and Mathematics program, 2020 to 2026<br>GPAX 4.00 out of 4.00, grades 7 to 12</p>
+
+          <h3>Courses</h3>
+          <ul>
+            <li>CS50's Introduction to Programming with Python, Harvard University, 2023</li>
+            <li>Engineering Drawing, Chiang Mai University Lifelong Education, 2024 (grade B)</li>
+            <li>Calculus for Engineering 1, short course, 2025 (grade A)</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Methods</h3>
+          <dl class="methods">
+            <div><dt>Languages</dt><dd>C, C++, Python, JavaScript, TypeScript, Luau</dd></div>
+            <div><dt>Vision and AI</dt><dd>OpenCV, MediaPipe, XGBoost, Gemini API</dd></div>
+            <div><dt>Web and mobile</dt><dd>Flask, PostgreSQL, React, React Native, Firebase, Vercel</dd></div>
+            <div><dt>Games and 3D</dt><dd>Roblox Studio, Blender, AI coding agents</dd></div>
+            <div><dt>Hardware</dt><dd>Arduino, competition robots</dd></div>
+          </dl>
+
+          <h3>Field work</h3>
+          <ul>
+            <li>Promoted the POSN Computer exam at school and tutored applicants in programming.</li>
+            <li>Presented the school's AI projects at the Private Education Showcase, Chiang Mai, July 2025.</li>
+            <li>Community service as a Territorial Defense Student, including free haircuts for elderly men.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="tip" class="desk" aria-labelledby="tip-title">
+      <div class="tip-card">
+        <span class="pin" aria-hidden="true"></span>
+        <h2 id="tip-title">Send a tip</h2>
+        <p>Have an internship, a project or a question? Email is the fastest way to reach me.</p>
+        <p class="leads">
+          <a href="mailto:natthawatkittikhunsingkhon@gmail.com">natthawatkittikhunsingkhon@gmail.com</a>
+          <a href="https://github.com/Natthawat-17">github.com/Natthawat-17</a>
+        </p>
+      </div>
+      <blockquote class="quote">
+        <p>It is a capital mistake to theorize before one has data.</p>
+        <footer>Sherlock Holmes, <cite>A Scandal in Bohemia</cite>, 1891</footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Natthawat Kittikhunsingkhon. <a href="https://github.com/Natthawat-17/Natthawat-17.github.io">Source of this page</a></p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
