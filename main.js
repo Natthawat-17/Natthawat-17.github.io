@@ -169,5 +169,16 @@
   openCase(location.hash.slice(1));
 
   const year = document.getElementById("year");
-  if (year) year.textContent = new Date().getFullYear();
+  if (year) {
+    const y = new Date().getFullYear();
+    year.textContent = document.documentElement.lang === "th" ? y + 543 : y;
+  }
+
+  // Remember the chosen language and keep the reader on the same section.
+  document.querySelectorAll("a[data-lang]").forEach((link) => {
+    link.addEventListener("click", () => {
+      try { localStorage.setItem("lang", link.dataset.lang); } catch (e) { /* storage blocked */ }
+      if (location.hash) link.href = link.getAttribute("href") + location.hash;
+    });
+  });
 })();
